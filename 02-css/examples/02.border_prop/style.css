@@ -1,0 +1,55 @@
+.border_box{
+
+
+height: 300px;
+width: 300px;
+background-color: yellow;
+float: left;
+
+/*All sides*/
+
+border-width: ;
+border-style: ;
+border-color: ;
+border: 10px solid red;
+
+/*Top*/
+border-top-width: ;
+border-top-style: ;
+border-top-color: ;
+border-top:20px solid green;
+
+
+/*right*/
+border-right-width: ;
+border-right-style: ;
+border-right-color: ;
+border-right:20px solid purple;
+
+
+
+/*bottom*/
+border-bottom-width: ;
+border-bottom-style: ;
+border-bottom-color: ;
+border-bottom:20px solid darkcyan;
+
+
+/*left*/
+border-left-width: ;
+border-left-style: ;
+border-left-color: ;
+border-left:20px solid blue;
+
+
+/*border 20 properties all, main 5 properties 
+
+border: ;
+border-top: ;
+border-right: ;
+border-bottom: ;
+border-left: ;
+*/
+}
+
+/*20*/
